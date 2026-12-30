@@ -361,8 +361,8 @@ public class RecorderService extends Service {
     }
 
     /**
-     * Asks the camera for one picture at a time. A repeating request runs at 30 fps on some phones (seen on an
-     * Honor 9N) whatever rate is requested, and that keeps them hot.
+     * Asks the camera for one picture at a time. A repeating request runs at 30 fps on some phones,
+     * whatever rate is requested, and that keeps them hot.
      */
     private final Runnable shoot = new Runnable() {
         @Override public void run() {
@@ -416,7 +416,7 @@ public class RecorderService extends Service {
                 if (codec != owner) { d.close(); return; }
                 camera = d;
                 try {
-                    // On some phones (seen on an Honor 9N) the video template makes the camera software use twice the processor time.
+                    // On some phones the video template makes the camera software use twice the processor time.
                     CaptureRequest.Builder b = d.createCaptureRequest(CameraDevice.TEMPLATE_PREVIEW);
                     b.addTarget(stamper.cameraTarget);
                     if (fps != null) b.set(CaptureRequest.CONTROL_AE_TARGET_FPS_RANGE, fps);

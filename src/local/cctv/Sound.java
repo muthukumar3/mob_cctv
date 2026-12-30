@@ -36,7 +36,7 @@ class Sound extends Thread {
         MediaCodec codec = null;
         try {
             int min = AudioRecord.getMinBufferSize(RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT);
-            // The normal microphone mode cuts deep voices on some phones: on an Honor 9N, 25 dB below 300 Hz.
+            // The normal microphone mode cuts deep voices on some phones, by about 25 dB below 300 Hz.
             mic = new AudioRecord(clearVoice ? MediaRecorder.AudioSource.VOICE_RECOGNITION : MediaRecorder.AudioSource.MIC, RATE, AudioFormat.CHANNEL_IN_MONO,
                     AudioFormat.ENCODING_PCM_16BIT, Math.max(min, SAMPLES * 2 * 8));
             if (mic.getState() != AudioRecord.STATE_INITIALIZED) throw new IllegalStateException("microphone");

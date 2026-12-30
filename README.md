@@ -14,14 +14,10 @@ There is no account, no advertising and no server to run. The app is about 50 KB
 - Makes quiet and deep voices easier to hear
 - Plays recordings in the app
 
-## Tested phones
-
-| Phone | Android | Result |
-|---|---|---|
-| Honor 9N (LLD-AL20) | 9 (EMUI 9.1) | Works |
+## Android version
 
 It needs Android 9 or newer, but **only Android 9 has been tested**. Newer versions limit using the camera from the
-background, so starting after a restart may not work there. Reports for other phones are welcome.
+background, so starting after a restart may not work there. Reports for other versions are welcome.
 
 ## Install
 
@@ -31,8 +27,8 @@ background, so starting after a restart may not work there. Reports for other ph
 4. Tap **Allow running in the background** if the button is shown.
 5. Restart the phone once and check that recording starts by itself.
 
-Some makers stop apps in the background. On Huawei and Honor, open **Settings > Battery > App launch**, turn off automatic
-management for CCTV and allow all three options. Other makers have similar settings.
+Some makers stop apps in the background. If recording does not start by itself, look for a setting such as
+**Battery > App launch** or **Autostart** in the phone's settings and allow CCTV to start by itself and run in the background.
 
 Clips are in the `CCTV` folder of the phone's storage, sorted by day.
 
