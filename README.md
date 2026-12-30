@@ -1,4 +1,4 @@
-# old-phone-cctv
+# mob_cctv
 
 Turn an old Android phone into a simple security camera. It records day and night with the screen off, deletes the
 oldest clips when the phone fills up, and can send every clip to your own private Telegram channel.
