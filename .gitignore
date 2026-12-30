@@ -1,0 +1,13 @@
+# Build output
+build/
+*.apk
+*.idsig
+*.class
+# Never publish: signing keys, bot tokens, recordings
+*.jks
+*.keystore
+*token*.txt
+*.conf
+.env
+*.mp4
+*.log
